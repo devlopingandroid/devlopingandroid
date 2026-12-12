@@ -45,26 +45,6 @@ Creators can publish videos in chunks and track viewership. Viewers can subscrib
 
 A voice assistant that runs on local hardware. Faster Whisper transcribes speech, Ollama generates a reply, and Kokoro streams the response back as audio.
 
-### 🏛️ [JanSetu — Smart E-Governance Platform](https://github.com/devlopingandroid/JanSetu)
-
-A citizen-to-government issue reporting platform for tracking civic problems such as potholes, waterlogging, and infrastructure concerns in real time.
-
-**Built with:** React · JavaScript · Firebase
-
-### 👁️ [AetherNet — Object Detection System](https://github.com/devlopingandroid/AetherNet)
-
-A YOLOv8-based computer vision project covering model training, evaluation, failure analysis, and inference on a custom dataset.
-
-**Built with:** Python · YOLOv8 · OpenCV · PyTorch
-
-### ⚙️ CRM Automation System — EY Techathon
-
-A CRM platform for managing customer interactions, tracking leads, and automating workflows, built for an Aditya Birla Group use case.
-
-**Built with:** React · Context API · Node.js · MongoDB
-
-[Explore more repositories →](https://github.com/devlopingandroid?tab=repositories)
-
 ## Tech stack
 
 | Area | Technologies |
