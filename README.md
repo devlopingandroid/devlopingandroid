@@ -33,6 +33,19 @@ I'm a Computer Science undergraduate at **VIPS-TC, Delhi**, working across full-
 
 ## Featured projects
 
+### [ProofPack](https://github.com/devlopingandroid/proofpack) · AI code review
+
+Import a project folder and trace each AI review suggestion to the source lines behind it. Reviewers can record which findings they accept and export their notes. [Try the code demo](https://proofpack-36639.web.app)
+
+### [Sahayak](https://github.com/devlopingandroid/Sahayak) · Camera-assisted memory companion
+
+An assistive prototype for people living with early-stage dementia. It uses camera input to offer reminders about familiar faces and gives caregivers a dashboard for everyday assistance. [See the walkthrough](https://github.com/devlopingandroid/Sahayak/blob/main/docs/DEMO.md)
+
+### [Suno](https://github.com/devlopingandroid/Suno_Promptwars) · Bilingual donation coordination
+
+A Next.js and TypeScript demo where a hospital coordinator can publish a blood request, a volunteer can respond, and both can follow the appointment through confirmation.
+
+
 ### 🏛️ [JanSetu — Smart E-Governance Platform](https://github.com/devlopingandroid/JanSetu)
 
 A citizen-to-government issue reporting platform for tracking civic problems such as potholes, waterlogging, and infrastructure concerns in real time.
