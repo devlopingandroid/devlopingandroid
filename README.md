@@ -11,7 +11,7 @@
 
 <br/>
 
-`🔬 Research Intern @ DRDO SSPL` • `💻 Intern @ Infosys Springboard 7.0` • `🎓 Ex-Research Intern @ IIIT Delhi`
+`🔬 Research Intern @ DRDO SSPL` • `💻 Intern@ Infosys Springboard 7.0` • `🎓 Ex-Research Intern @ IIIT Delhi`
 
 </div>
 
